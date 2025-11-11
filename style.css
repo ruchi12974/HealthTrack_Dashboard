@@ -1,0 +1,160 @@
+/* simple medical color style */
+body{
+  font-family: 'Segoe UI', sans-serif;
+  margin:0;
+  background-color:#f6fbfa;
+}
+
+/* grid layout */
+.wrapper{
+  display:grid;
+  grid-template-columns:230px 1fr;
+  min-height:100vh;
+}
+
+/* sidebar */
+.left-menu{
+  background:#00a295;
+  color:#fff;
+  padding:15px;
+}
+
+.left-menu ul{
+  list-style:none;
+  padding:0;
+}
+
+.left-menu li{
+  padding:10px 0;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.left-menu li:hover{
+  color:#d4f8e8;
+}
+
+/* main section */
+.main-section{
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+/* top bar */
+.top-bar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.profile-pic{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  border:2px solid #00a295;
+}
+
+.user-info{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.notify i{
+  font-size:20px;
+  color:#00a295;
+}
+
+/* health boxes */
+.health-boxes{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+}
+
+.info-box{
+  background:#fff;
+  border-radius:10px;
+  text-align:center;
+  padding:15px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.info-box:hover{
+  transform:scale(1.03);
+}
+
+.info-box i{
+  font-size:22px;
+  color:#00a295;
+  margin-bottom:5px;
+}
+
+/* tables */
+.table-area table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  border-radius:8px;
+}
+
+.table-area th, .table-area td{
+  padding:10px;
+  border-bottom:1px solid #e5e5e5;
+}
+
+.table-area th{
+  background:#d9f2ee;
+  text-align:left;
+}
+
+/* prescriptions */
+.med-list{
+  background:#fff;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.med-list ul{
+  padding:0;
+  list-style:none;
+}
+
+.med-list li{
+  margin:8px 0;
+}
+
+/* patient info */
+.patient-details{
+  background:#fff;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* footer */
+.footer{
+  text-align:center;
+  margin-top:auto;
+  font-size:13px;
+  color:#666;
+  padding:8px;
+}
+
+/* responsive view */
+@media(max-width:768px){
+  .wrapper{
+    grid-template-columns:1fr;
+  }
+  .left-menu{
+    text-align:center;
+  }
+  .health-boxes{
+    grid-template-columns:1fr 1fr;
+  }
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthTrack Dashboard</title>
+
+  <!-- linking css file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- font awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- main wrapper -->
+  <div class="wrapper" style="background: transparent">
+
+    <!-- sidebar section -->
+    <aside class="left-menu">
+      <h2 style="text-align:center;">HealthTrack</h2>
+      <ul>
+        <li><i class="fa fa-home"></i> Overview</li>
+        <li><i class="fa fa-calendar"></i> Appointments</li>
+        <li><i class="fa fa-pills"></i> Prescriptions</li>
+        <li><i class="fa fa-file-medical"></i> Reports</li>
+        <li><i class="fa fa-gear"></i> Settings</li>
+      </ul>
+    </aside>
+
+    <!-- main content -->
+    <main class="main-section">
+
+      <!-- top bar -->
+      <header class="top-bar">
+        <div class="user-info">
+          <img src="doctor_photo.avif" alt="Patient Photo" class="profile-pic">
+          <h3>Ruchi Ruchitha</h3>
+        </div>
+        <div class="notify">
+          <i class="fa fa-bell"></i>
+        </div>
+      </header>
+
+      <!-- health boxes -->
+      <section class="health-boxes">
+        <!-- added manually for layout -->
+        <div class="info-box">
+          <i class="fa fa-heartbeat"></i>
+          <h4>Heart Rate</h4>
+          <p>82 bpm</p>
+        </div>
+        <div class="info-box">
+          <i class="fa fa-stethoscope"></i>
+          <h4>Blood Pressure</h4>
+          <p>118/78 mmHg</p>
+        </div>
+        <div class="info-box">
+          <i class="fa fa-cloud"></i>
+          <h4>Oxygen</h4>
+          <p>97%</p>
+        </div>
+        <div class="info-box">
+          <i class="fa fa-weight"></i>
+          <h4>BMI</h4>
+          <p>22.1</p>
+        </div>
+      </section>
+
+      <!-- appointments -->
+      <section class="table-area">
+        <h3>Appointments</h3>
+        <table>
+          <tr>
+            <th>Date</th>
+            <th>Doctor</th>
+            <th>Department</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Nov 15, 2025</td>
+            <td>Dr. Meena</td>
+            <td>Cardiology</td>
+            <td>Confirmed</td>
+          </tr>
+          <tr>
+            <td>Dec 05, 2025</td>
+            <td>Dr. Arun</td>
+            <td>ENT</td>
+            <td>Pending</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- medicines -->
+      <section class="med-list">
+        <h3>Prescriptions</h3>
+        <ul>
+          <li><i class="fa fa-capsules"></i> Paracetamol 500mg — Dr. Meena — 5 days</li>
+          <li><i class="fa fa-capsules"></i> Vitamin D3 — Dr. Arun — 10 days</li>
+        </ul>
+      </section>
+
+      <!-- profile -->
+      <section class="patient-details">
+        <h3>Patient Profile</h3>
+        <p><b>Name:</b> Ruchi Ruchitha</p>
+        <p><b>Age:</b> 26</p>
+        <p><b>Gender:</b> Female</p>
+        <p><b>Email:</b> ruchi@gmail.com</p>
+        <p><b>Phone:</b> 9876543210</p>
+        <p><b>Doctor Assigned:</b> Dr. Meena</p>
+      </section>
+
+      <!-- footer -->
+      <footer class="footer">
+        <p>&copy; 2025 HealthTrack | Created manually by Ruchi Ruchitha</p>
+      </footer>
+
+    </main>
+  </div>
+</body>
+</html>
+
